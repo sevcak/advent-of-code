@@ -1,0 +1,4 @@
+# Puzzle inputs must not be committed
+input/
+
+build/
