@@ -1,0 +1,5 @@
+{
+    "cmake.sourceDirectory": "/home/sevcak/projects/aoc/2026/cpp",
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "C_Cpp.default.cppStandard": "c++23"
+}
